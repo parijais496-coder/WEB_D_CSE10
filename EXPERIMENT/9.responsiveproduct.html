@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Product Grid</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .product {
+            background: white;
+            padding: 15px;
+            text-align: center;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        .product img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        button {
+            background: blue;
+            color: white;
+            padding: 8px;
+            border: none;
+            cursor: pointer;
+        }
+
+        @media (max-width: 1024px) {
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Products</h1>
+
+    <div class="product-grid">
+
+        <div class="product">
+            <img src="watch.jpg">
+            <h3>Smart Watch</h3>
+            <p>Price: ₹999</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="shoes.jpg">
+            <h3>Sports Shoes</h3>
+            <p>Price: ₹1499</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="bag.jpg">
+            <h3>Travel Bag</h3>
+            <p>Price: ₹799</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="headphones.jpg">
+            <h3>Headphones</h3>
+            <p>Price: ₹1199</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+<footer>
+    <small> Name: Pari Jaiswal, 
+        2026B01010538
+    </small>
+</footer>
+</body>
+</html> 
